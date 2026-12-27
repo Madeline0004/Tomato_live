@@ -1,0 +1,25 @@
+{
+  "name": "tomato-live",
+  "version": "1.0.0",
+  "description": "Order dispatch and live tracking backend",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node src/server.js",
+    "worker": "node src/worker.js",
+    "dev": "node --watch --env-file=.env src/server.js",
+    "test": "node --test --test-concurrency=1 test/e2e.test.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "bullmq": "^6.9.3",
+    "express": "^4.22.3",
+    "ioredis": "^6.2.0",
+    "jsonwebtoken": "^9.0.3",
+    "pg": "^8.23.1",
+    "swagger-ui-express": "^5.0.1",
+    "zod": "^3.25.76"
+  }
+}
